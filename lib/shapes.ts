@@ -10,7 +10,7 @@ import {
 
 import type { NodeShape } from "@/types/canvas";
 
-export const SHAPE_DRAG_MIME_TYPE = "application/x-ghost-canvas-shape";
+export const SHAPE_DRAG_MIME_TYPE = "application/x-specdriven-canvas-shape";
 
 export interface ShapeDragPayload {
   shape: NodeShape;

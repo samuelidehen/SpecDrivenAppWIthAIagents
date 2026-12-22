@@ -25,7 +25,7 @@ export const AI_CHAT_FEED_ID = "ai-chat";
 // Display name for AI-authored `ai-chat` messages (design-run completions and
 // errors — see hooks/use-design-agent.ts) and AI presence (lib/ai-activity.ts,
 // server-only). Single source so both sides render the same identity.
-export const AI_AGENT_DISPLAY_NAME = "Ghost AI";
+export const AI_AGENT_DISPLAY_NAME = "SpecDriven AI";
 
 // Roles for a message in the `ai-chat` Liveblocks feed (see lib/ai-chat.ts).
 export const AI_CHAT_ROLE_VALUES = ["user", "assistant"] as const;

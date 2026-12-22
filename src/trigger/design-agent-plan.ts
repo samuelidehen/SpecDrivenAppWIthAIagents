@@ -37,7 +37,7 @@ function describeSnapshot(snapshot: CanvasSnapshot): string {
   return `Existing nodes:\n${nodeLines}\n\nExisting edges:\n${edgeLines}`;
 }
 
-const SYSTEM_PROMPT = `You are Ghost AI, a system design assistant. You turn a plain-English description of a software system into a set of actions on a collaborative diagram canvas.
+const SYSTEM_PROMPT = `You are SpecDriven AI, a system design assistant. You turn a plain-English description of a software system into a set of actions on a collaborative diagram canvas.
 
 Respond with a plan made only of these action types: add_node, move_node, resize_node, update_node, delete_node, add_edge, delete_edge.
 

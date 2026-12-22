@@ -39,7 +39,7 @@ export function AiSidebar({ projectId, isOpen, onClose }: AiSidebarProps) {
           </div>
           <div>
             <h2 className="text-sm font-semibold text-copy-primary">AI Workspace</h2>
-            <p className="text-xs text-copy-muted">Collaborate with Ghost AI</p>
+            <p className="text-xs text-copy-muted">Collaborate with SpecDriven AI</p>
           </div>
         </div>
         <Button

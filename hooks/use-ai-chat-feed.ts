@@ -79,7 +79,7 @@ export function useAiChatFeed(): UseAiChatFeedReturn {
 
   // Posts an AI-authored message (design-run completion or error — see
   // hooks/use-design-agent.ts) into the same feed as a `role: "assistant"`
-  // entry from Ghost AI, so a run's outcome is visible to everyone in the
+  // entry from SpecDriven AI, so a run's outcome is visible to everyone in the
   // room, not just the person who submitted the prompt.
   const sendAssistantMessage = (content: string): Promise<boolean> => {
     const trimmed = content.trim();
