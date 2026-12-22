@@ -88,7 +88,7 @@ export function AiArchitectTab({ projectId, statusText }: AiArchitectTabProps) {
               <Bot className="h-5 w-5" />
             </div>
             <p className="text-sm text-copy-muted">
-              Describe the system you want to build and Ghost AI will help you design it.
+              Describe the system you want to build and SpecDriven AI will help you design it.
             </p>
             <div className="flex flex-col gap-2">
               {STARTER_PROMPTS.map((prompt) => (
@@ -154,7 +154,7 @@ export function AiArchitectTab({ projectId, statusText }: AiArchitectTabProps) {
               className="h-1.5 w-1.5 shrink-0 animate-pulse rounded-full"
               style={{ backgroundColor: USER_ACCENT.text }}
             />
-            <span className="truncate">{statusText ?? "Ghost AI is working…"}</span>
+            <span className="truncate">{statusText ?? "SpecDriven AI is working…"}</span>
           </div>
         ) : null}
         <Textarea
@@ -167,7 +167,7 @@ export function AiArchitectTab({ projectId, statusText }: AiArchitectTabProps) {
             }
           }}
           disabled={isBusy}
-          placeholder="Ask Ghost AI to design something…"
+          placeholder="Ask SpecDriven AI to design something…"
           className="min-h-[72px] max-h-[160px] resize-none border-surface-border bg-subtle text-sm text-copy-primary placeholder:text-copy-faint disabled:opacity-60"
         />
         {chat.sendError ? <p className="mt-1.5 text-xs text-error">{chat.sendError}</p> : null}

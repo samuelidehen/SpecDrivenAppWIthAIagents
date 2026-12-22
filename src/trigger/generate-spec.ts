@@ -18,7 +18,7 @@ export const generateSpecPayloadSchema = z.object({
 
 export type GenerateSpecPayload = z.infer<typeof generateSpecPayloadSchema>;
 
-const SYSTEM_PROMPT = `You are Ghost AI, a technical writer for a collaborative system design tool. Turn a project's canvas graph and its chat history into a clear, well-organized Markdown technical specification.
+const SYSTEM_PROMPT = `You are SpecDriven AI, a technical writer for a collaborative system design tool. Turn a project's canvas graph and its chat history into a clear, well-organized Markdown technical specification.
 
 Structure the document with headings such as Overview, Architecture, Components, Data Flow, and Considerations — adapt these to what's actually on the canvas rather than forcing every section to appear if there's nothing to say there.
 

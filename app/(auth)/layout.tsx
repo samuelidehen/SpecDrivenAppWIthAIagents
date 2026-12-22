@@ -45,7 +45,7 @@ export default function AuthLayout({
         <div className="relative flex items-center gap-2">
           <div className="h-7 w-7 rounded-md bg-brand" />
           <span className="text-base font-bold text-copy-primary">
-            Ghost AI
+            SpecDriven AI
           </span>
         </div>
 
@@ -54,7 +54,7 @@ export default function AuthLayout({
             Design systems at the speed of thought.
           </h1>
           <p className="mt-4 text-lg text-copy-secondary">
-            Describe your architecture in plain English. Ghost AI maps it to a
+            Describe your architecture in plain English. SpecDriven AI maps it to a
             shared canvas your whole team can refine in real time.
           </p>
 
@@ -76,7 +76,7 @@ export default function AuthLayout({
         </div>
 
         <p className="relative text-xs text-copy-faint">
-          © {new Date().getFullYear()} Ghost AI. All rights reserved.
+          © {new Date().getFullYear()} SpecDriven AI. All rights reserved.
         </p>
       </div>
 
